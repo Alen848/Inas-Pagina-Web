@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Tentación - Postres Artesanales</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Dulce Tentación</h1>
+                <p>Postres Artesanales</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#presentaciones">Presentaciones</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Dulces momentos en cada bocado</h2>
+            <p>Descubre nuestra selección de postres artesanales elaborados con los mejores ingredientes</p>
+            <a href="#menu" class="btn">Ver Menú</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Nuestro Menú</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="tartas">Tartas</button>
+                <button class="filter-btn" data-filter="postres">Postres</button>
+                <button class="filter-btn" data-filter="dulces">Dulces</button>
+            </div>
+            <div class="menu-grid" id="menu-grid">
+                <!-- Los productos se cargarán dinámicamente con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Presentaciones Section -->
+    <section id="presentaciones" class="presentaciones">
+        <div class="container">
+            <h2 class="section-title">Nuestras Presentaciones</h2>
+            <p class="section-subtitle">Elige la opción que mejor se adapte a tus necesidades</p>
+            <div class="presentaciones-grid">
+                <div class="presentacion-card">
+                    <div class="presentacion-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Individual / Reventa</h3>
+                    <p>Perfecto para disfrutar en el momento o para emprendedores que quieren revender nuestros productos</p>
+                    <ul class="presentacion-features">
+                        <li>Porciones individuales</li>
+                        <li>Ideal para cafeterías</li>
+                        <li>Packaging especial</li>
+                        <li>Precios mayoristas</li>
+                        <li>Pedidos recurrentes</li>
+                    </ul>
+                    <div class="presentacion-price">
+                        <span class="price">Desde $200</span>
+                    </div>
+                    <button class="btn btn-presentacion" data-presentacion="individual">Consultar</button>
+                </div>
+
+                <div class="presentacion-card featured">
+                    <div class="presentacion-badge">Más Popular</div>
+                    <div class="presentacion-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Grande</h3>
+                    <p>Ideal para compartir en familia o reuniones pequeñas</p>
+                    <ul class="presentacion-features">
+                        <li>Porciones para 8-12 personas</li>
+                        <li>Variedad de sabores</li>
+                        <li>Decoración personalizada</li>
+                        <li>Entrega en 24-48 horas</li>
+                        <li>Opción sin TACC disponible</li>
+                    </ul>
+                    <div class="presentacion-price">
+                        <span class="price">Desde $1200</span>
+                    </div>
+                    <button class="btn btn-presentacion" data-presentacion="grande">Consultar</button>
+                </div>
+
+                <div class="presentacion-card">
+                    <div class="presentacion-icon">
+                        <i class="fas fa-glass-cheers"></i>
+                    </div>
+                    <h3>Para Eventos</h3>
+                    <p>Soluciones completas para tus eventos especiales</p>
+                    <ul class="presentacion-features">
+                        <li>Mesas dulces completas</li>
+                        <li>Catering para eventos</li>
+                        <li>Diseño personalizado</li>
+                        <li>Asesoramiento gratuito</li>
+                        <li>Servicio de montaje</li>
+                    </ul>
+                    <div class="presentacion-price">
+                        <span class="price">Consultar presupuesto</span>
+                    </div>
+                    <button class="btn btn-presentacion" data-presentacion="eventos">Consultar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Nuestra Historia</h2>
+                    <p>En Dulce Tentación llevamos más de 10 años endulzando los momentos especiales de nuestros clientes. Cada postre es elaborado artesanalmente con ingredientes de primera calidad y mucho amor.</p>
+                    <p>Nuestro compromiso es ofrecerte sabores auténticos que te transporten a los mejores recuerdos de la infancia, combinando tradición e innovación en cada creación.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab794f27d2e9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Nuestro local de postres">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Visítanos</h3>
+                    <p><strong>Dirección:</strong> Calle Dulce 123, Ciudad Postre</p>
+                    <p><strong>Teléfono:</strong> (123) 456-7890</p>
+                    <p><strong>Horario:</strong> Lunes a Sábado: 9:00 - 20:00</p>
+                    <p><strong>Domingo:</strong> 10:00 - 18:00</p>
+                </div>
+                <div class="contact-form">
+                    <h3>Envíanos un mensaje</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Tu nombre" required>
+                        <input type="email" placeholder="Tu email" required>
+                        <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                        <button type="submit" class="btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Dulce Tentación</h3>
+                    <p>Postres Artesanales</p>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Dulce Tentación. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para presentaciones -->
+    <div id="presentacionModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modalTitle">Consulta sobre Presentación</h2>
+            <form id="presentacionForm">
+                <input type="hidden" id="presentacionType" name="presentacionType">
+                <input type="text" placeholder="Tu nombre" required>
+                <input type="email" placeholder="Tu email" required>
+                <input type="tel" placeholder="Tu teléfono" required>
+                <textarea placeholder="Cuéntanos más sobre tu necesidad..." rows="5" required></textarea>
+                <button type="submit" class="btn">Enviar Consulta</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
